@@ -81,7 +81,7 @@ def main():
 
                 if prev_roll is None or abs(roll - prev_roll) > ROLL_THRESHOLD:
                     print(f"[{hand_label}] Wrist Roll: {roll:.2f}°")
-                    prev_roll = roll
+                    prev_roll = roll #wsg
 
                 # -------- STATE CHANGE PRINT -------- #
                 for i in range(5):
