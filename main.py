@@ -26,7 +26,8 @@ def main():
     global prev_roll
 
     # Force Windows camera backend
-    cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+    #cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+    cap = cv2.VideoCapture(0)
 
     if not cap.isOpened():
         print("❌ Camera failed to open")
